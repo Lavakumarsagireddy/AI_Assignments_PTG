@@ -1,0 +1,3 @@
+D:/task-2/build/CMakeFiles/factory_monitor.dir
+D:/task-2/build/CMakeFiles/ALL_BUILD.dir
+D:/task-2/build/CMakeFiles/ZERO_CHECK.dir
